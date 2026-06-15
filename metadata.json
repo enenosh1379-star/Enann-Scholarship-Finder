@@ -1,0 +1,6 @@
+{
+  "name": "Enann Academic and Seminary Scholarship Finder",
+  "description": "Discover free funding for traditional academic, theological, and seminary studies. Get matched with up-to-date opportunities curated by our search assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
